@@ -1,59 +1,82 @@
 package Biblioteca;
 
+/**
+ * Classe responsável por representar um livro.
+ * Armazena código, título, autor e categoria.
+ */
 public class Livro {
 
-    // Atributos privados que armazenam os dados do livro
+    // Atributos que guardam as informações do livro
     private int codigo;
     private String titulo;
     private String autor;
     private String categoria;
 
-    // Construtor utilizado para criar um novo livro
+    /**
+     * Construtor da classe Livro.
+     * Recebe as informações necessárias para criar um livro.
+     */
     public Livro(int codigo, String titulo, String autor, String categoria) {
 
-        // Recebe os valores e guarda nos atributos
+        // Guarda os valores recebidos nos atributos
         this.codigo = codigo;
         this.titulo = titulo;
         this.autor = autor;
         this.categoria = categoria;
     }
 
-    // Retorna o código do livro
+    /**
+     * Método que retorna o código do livro.
+     */
     public int getCodigo() {
         return codigo;
     }
 
-    // Altera o código do livro
+    /**
+     * Método que altera o código do livro.
+     */
     public void setCodigo(int codigo) {
         this.codigo = codigo;
     }
 
-    // Retorna o título do livro
+    /**
+     * Método que retorna o título do livro.
+     */
     public String getTitulo() {
         return titulo;
     }
 
-    // Altera o título do livro
+    /**
+     * Método que altera o título do livro.
+     */
     public void setTitulo(String titulo) {
         this.titulo = titulo;
     }
 
-    // Retorna o nome do autor
+    /**
+     * Método que retorna o autor do livro.
+     */
     public String getAutor() {
         return autor;
     }
 
-    // Altera o nome do autor
+    /**
+     * Método que altera o autor do livro.
+     */
     public void setAutor(String autor) {
         this.autor = autor;
     }
 
-    // Retorna a categoria do livro
+    /**
+     * Método que retorna a categoria do livro.
+     */
     public String getCategoria() {
         return categoria;
     }
 
-    // Altera a categoria do livro
+    /**
+     * Método que altera a categoria do livro.
+     */
     public void setCategoria(String categoria) {
         this.categoria = categoria;
     }
